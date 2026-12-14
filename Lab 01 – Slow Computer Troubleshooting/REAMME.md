@@ -1,4 +1,4 @@
-# Lab 01 Slow Computer Troubleshooting
+# Lab 01-Slow Computer Troubleshooting
 
 ## Overview
 This lab focuses on finding and fixing common Windows performance issues. It covers checking system information, monitoring CPU and RAM usage, identifying applications that use system resources, and reviewing startup and background applications. It also includes using Windows Disk Cleanup to check and remove unnecessary temporary files. The purpose of this lab is to understand why a computer may become slow and learn how to perform basic troubleshooting using built-in Windows tools.
